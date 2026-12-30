@@ -1,0 +1,35 @@
+Category,Field,Unit,Illustrative example,Your project or Quote A,Quote B,Notes
+Identification,Door reference,Text,D01,,,Use unique reference only
+Identification,Intended application,Text,Main entrance,,,Confirm actual exposure
+Initial survey,Measured opening type,Text,To be confirmed,,,Distinguish rough opening internal frame or existing leaf
+Initial survey,Opening width top,mm,,,,Preliminary observation only
+Initial survey,Opening width middle,mm,,,,Preliminary observation only
+Initial survey,Opening width bottom,mm,,,,Preliminary observation only
+Initial survey,Opening height left,mm,,,,Preliminary observation only
+Initial survey,Opening height centre,mm,,,,Preliminary observation only
+Initial survey,Opening height right,mm,,,,Preliminary observation only
+Initial survey,Existing frame condition,Text,,,,Competent installer assesses
+Initial survey,Finished floor level and transition,Text,,,,Confirm with project professional
+Catalogue reference,Nominal leaf height,mm,2006.6,,,79 inches; illustrative catalogue dimension only
+Catalogue reference,Nominal leaf width,mm,914.4,,,36 inches; illustrative catalogue dimension only
+Catalogue reference,Nominal leaf thickness,mm,32,,,Illustrative catalogue dimension only
+Approved dimensions,Final approved leaf height,mm,,,,Manufacturer and installer confirm
+Approved dimensions,Final approved leaf width,mm,,,,Manufacturer and installer confirm
+Approved dimensions,Final approved leaf thickness,mm,,,,Manufacturer and installer confirm
+Approved dimensions,Final approved frame dimensions,Document,,,,Approved drawing required
+Approved dimensions,Required clear passage,mm,,,,Professional confirmation
+Approved dimensions,Approved handing and operation,Text,,,,Confirm before manufacture
+Specification,Timber species and construction,Text,,,,Written product specification
+Specification,Design and finish reference,Text,,,,Approved drawing and physical sample
+Specification,Hardware and fittings reference,Text,,,,Check compatibility
+Specification,Applicable performance requirements,Document,,,,Qualified professional confirms
+Quote,Door leaf,INR,28000,,,Hypothetical amount not supplier pricing
+Quote,Frame,INR,9000,,,Hypothetical amount not supplier pricing
+Quote,Hardware,INR,4000,,,Hypothetical amount not supplier pricing
+Quote,Finish if not included,INR,3000,,,Hypothetical amount not supplier pricing
+Quote,Delivery and installation,INR,4000,,,Hypothetical amount not supplier pricing
+Quote,Subtotal before applicable tax,INR,48000,,,Sum example amounts once; not an actual quotation
+Quote,Applicable taxes,INR,,,,Confirm written calculation
+Quote,Total quoted cost,INR,,,,Confirm exact included and excluded items
+Quote,Lead time and exclusions,Text,,,,Obtain written confirmation
+Quote,Warranty and care conditions,Text,,,,Obtain written information
